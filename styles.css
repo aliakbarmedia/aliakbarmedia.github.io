@@ -389,3 +389,14 @@ a.contact-card:hover{transform:translateY(-2px)}
 .card h3 a .ext{font-size:.85em;color:var(--accent);font-weight:400}
 
 .tag-sep{color:var(--accent);font-weight:400;margin:0 .35em}
+
+/* Dec 2026 update: certificates + contact icons */
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin-top:1.5rem}
+.cert{margin:0}.cert img{width:100%;height:auto;border-radius:10px;border:1px solid rgba(128,128,128,.25)}
+.cert figcaption{margin-top:.5rem;font-size:.9rem;opacity:.85;text-align:center}
+.contact-icons{display:flex;justify-content:center;gap:1.6rem;flex-wrap:wrap;margin:2rem 0 .8rem}
+.c-icon{display:flex;flex-direction:column;align-items:center;gap:.35rem;color:inherit;text-decoration:none;opacity:.9;transition:opacity .2s,transform .2s}
+.c-icon svg{width:30px;height:30px}
+.c-icon span{font-size:.78rem;letter-spacing:.02em}
+.c-icon:hover{opacity:1;transform:translateY(-2px)}
+.contact-small{text-align:center;opacity:.75;font-size:.92rem}

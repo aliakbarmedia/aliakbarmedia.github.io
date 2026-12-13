@@ -126,7 +126,7 @@ var GALLERY = [
     {"src":"gallery/film/02.jpg","cat":"film","label":"Short Film","cap":"“Petang di Kedai Uncle” — crew portrait between takes"},
     {"src":"gallery/podcast/01.jpg","cat":"podcast","label":"Podcast","cap":"At the mixing desk — podcast production"},
     {"src":"gallery/podcast/02.jpg","cat":"podcast","label":"Podcast","cap":"Social Business Podcast Series — directing from the control room"},
-    {"src":"gallery/community/01.jpg","cat":"community","label":"Community","cap":"GreenBite social business idea — presenting the product with a faculty mentor"},
+    {"src":"gallery/community/01.jpg","cat":"community","label":"Social Business","cap":"GreenBite social business idea — presenting the product with a faculty mentor"},
     {"src":"gallery/community/02.jpg","cat":"community","label":"Community","cap":"Community cooking and food distribution — volunteer team"},
     {"src":"gallery/community/03.jpg","cat":"community","label":"Community","cap":"Community outreach — with local children"},
     {"src":"gallery/leadership/01.jpg","cat":"leadership","label":"Leadership","cap":"Sports carnival — community football team"},
@@ -134,7 +134,7 @@ var GALLERY = [
     {"src":"gallery/leadership/03.jpg","cat":"leadership","label":"Leadership","cap":"Echoes of July Revolution — debate final and cultural night"},
     {"src":"gallery/leadership/04.jpg","cat":"leadership","label":"Leadership","cap":"Exclusive Interaction Session — BASCA community gathering"},
     {"src":"gallery/leadership/05.jpg","cat":"leadership","label":"Leadership","cap":"BASCA community gathering"},
-    {"src":"gallery/leadership/06.jpg","cat":"leadership","label":"Leadership","cap":"Receiving a certificate of recognition on stage"},
+    {"src":"gallery/leadership/06.jpg","cat":"leadership","label":"Leadership","cap":"Receiving the Dean's List award on stage"},
   ];
 
   var grid = document.getElementById("galleryGrid");
